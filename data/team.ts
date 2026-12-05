@@ -1,0 +1,6 @@
+import type { TeamMember } from "@/types";
+export const team: TeamMember[] = [
+  { name: "Alex Morgan", role: "Frontend Developer", bio: "Placeholder profile · Shapes accessible, high-performance interfaces into thoughtful digital experiences.", initials: "AM", image: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=720&q=85", skills: ["React", "Next.js", "TypeScript"], social: { linkedin: "https://www.linkedin.com/", github: "https://github.com/" } },
+  { name: "Jordan Blake", role: "Product Designer", bio: "Placeholder profile · Connects research, refined visual systems, and intuitive product thinking.", initials: "JB", image: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=720&q=85", skills: ["UI/UX", "Figma", "Prototyping"], social: { linkedin: "https://www.linkedin.com/", github: "https://github.com/" } },
+  { name: "Taylor Reed", role: "Full-Stack Developer", bio: "Placeholder profile · Builds dependable digital products, from elegant frontend to resilient APIs.", initials: "TR", image: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=720&q=85", skills: ["Node.js", "PostgreSQL", "Cloud"], social: { linkedin: "https://www.linkedin.com/", github: "https://github.com/" } },
+];
